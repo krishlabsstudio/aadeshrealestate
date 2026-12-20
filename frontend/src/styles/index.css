@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-ivory text-charcoal font-sans antialiased; overflow-x: hidden; }
+h1, h2, h3 { @apply font-serif; }
+.btn-gold { @apply inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-deep transition duration-500 hover:brightness-110; }
+.btn-outline { @apply inline-flex items-center gap-2 rounded-full border border-gold px-6 py-3 text-sm font-semibold text-gold transition duration-500 hover:bg-gold hover:text-deep; }
+
+.btn-sm { @apply inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-sm font-medium transition hover:opacity-90; }
+
+/* ---------- Premium hero / curves ---------- */
+.gold-text { background: linear-gradient(180deg, #E6C98A 0%, #C6A568 55%, #B08E4E 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.paper-bg { background-color: #F7F5EF; background-image: radial-gradient(ellipse at 20% 0%, rgba(198,165,104,.10), transparent 55%), radial-gradient(ellipse at 90% 100%, rgba(21,61,43,.06), transparent 50%); }
+.card-shadow { box-shadow: 0 10px 30px -12px rgba(11,33,24,.28); }
+.no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
