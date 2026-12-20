@@ -1,4 +1,7 @@
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:8000/api/v1";
+const BASE = import.meta.env.VITE_API_URL ||
+  (window.location.hostname === "localhost"
+    ? "http://localhost:8000/api/v1"
+    : "https://aadeshrealestate.onrender.com/api/v1");
 
 export const UNAUTH_EVENT = "admin:unauthorized";
 
