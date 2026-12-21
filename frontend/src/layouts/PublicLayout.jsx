@@ -1,7 +1,7 @@
 import { Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { MessageCircle } from "lucide-react";
+import WhatsAppIcon from "../components/WhatsAppIcon";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useLang } from "../contexts/LangContext";
@@ -22,7 +22,7 @@ export default function PublicLayout() {
       <Footer />
       <a href={waLink(settings.builder_whatsapp || waNumber(settings.builder_phone), "Hello AADESH")} target="_blank" rel="noreferrer" aria-label="WhatsApp"
         className="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-110">
-        <MessageCircle />
+        <WhatsAppIcon size={30} />
       </a>
     </>
   );

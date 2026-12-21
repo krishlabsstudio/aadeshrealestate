@@ -14,13 +14,13 @@ import {
   MapPin,
   MapPinned,
   Phone,
-  MessageCircle,
   Play,
   ShieldCheck,
   Tag,
   Map as MapIcon,
   Quote,
 } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 import { useLang } from "../contexts/LangContext";
 import { useFetch } from "../hooks/useFetch";
@@ -613,7 +613,7 @@ export function ContactBlock({ compact = false, embedded = false }) {
         rel="noreferrer"
         className="mt-2 inline-flex items-center gap-2 text-sm text-gold hover:underline"
       >
-        <MessageCircle size={14} />
+        <WhatsAppIcon size={14} />
         {t("chatWa")}
       </a>
     </div>

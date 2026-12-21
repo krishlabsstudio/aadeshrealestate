@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { ChevronDown, Menu, MessageCircle, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 import { AnimatePresence, motion } from "framer-motion";
 import { useLang } from "../contexts/LangContext";
 import { useFetch } from "../hooks/useFetch";
@@ -63,7 +64,10 @@ export default function Navbar() {
           <button onClick={() => setLang(lang === "en" ? "ta" : "en")} className="border-l border-white/20 pl-4 text-sm text-white" aria-label="Switch language">
             <span className={lang === "en" ? "text-gold" : ""}>EN</span> / <span className={lang === "ta" ? "text-gold" : ""}>தமிழ்</span>
           </button>
-          <a href={wa} target="_blank" rel="noreferrer" className="btn-outline !border-gold/80 !bg-deep/40 !py-2.5 backdrop-blur"><MessageCircle size={16} />{t("whatsapp")}</a>
+          <a href={wa} target="_blank" rel="noreferrer" className="btn-gold justify-center">
+  <WhatsAppIcon size={18} />
+  {t("whatsapp")}
+</a>
         </div>
         <button className="p-2 text-white lg:hidden" onClick={() => setOpen(true)} aria-label="Menu"><Menu /></button>
       </div>

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { MapPin, MessageCircle } from "lucide-react";
+import { MapPin } from "lucide-react";
+import WhatsAppIcon from "../../components/WhatsAppIcon";
 import { useLang } from "../../contexts/LangContext";
 import { useFetch } from "../../hooks/useFetch";
 import useSeo from "../../hooks/useSeo";
@@ -53,7 +54,7 @@ export default function PropertyDetail() {
           <div className="rounded-2xl bg-forest p-6 text-white">
             <p className="font-serif text-3xl text-gold">{price(p.price)}</p>
             <h3 className="mt-4 text-lg">{t("contactVia")}</h3>
-            <a href={wa} target="_blank" rel="noreferrer" className="btn-gold my-4 w-full justify-center"><MessageCircle size={16} />{t("chatWa")}</a>
+            <a href={wa} target="_blank" rel="noreferrer" className="btn-gold my-4 w-full justify-center"><WhatsAppIcon size={16} />{t("chatWa")}</a>
             <p className="mb-2 text-sm text-white/70">{t("enquireProp")}</p>
             <ContactForm propertyId={p.id} showType={false} defaultMessage={`I am interested in: ${title}`} />
           </div>
